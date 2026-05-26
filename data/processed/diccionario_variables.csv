@@ -1,0 +1,11 @@
+variable,tipo,rango_o_valores,valores_faltantes
+fecha,datetime,2018-10-31 a 2024-06-30,0
+ambito,categórica,"Internacional, Nacional",0
+anio,entera,2018 a 2024,0
+gasto,numérica,"73.13 a 8,276.17",0
+turistas,numérica,"6,627.00 a 1,082,751.00",0
+llegada_extranjeros,numérica,"8,338.00 a 469,353.00",0
+ocupacion_hotelera,numérica,1.55 a 78.54,0
+mes,numérica,1 a 12,0
+trimestre,numérica,1 a 4,0
+gasto_por_turista,numérica,0.00 a 0.02,0
